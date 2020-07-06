@@ -20,4 +20,5 @@ go func() {
 }() 
 ```
 
-* Not only [select](https://tour.golang.org/concurrency/5) on channel stops execution of other code but channel itself does it as well 
+* Not only [select](https://tour.golang.org/concurrency/5) on channel stops execution of other code but getting value from channel itself does it as well 
+* Does not apply when passing value to channel
